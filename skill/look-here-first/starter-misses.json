@@ -1,0 +1,159 @@
+{
+  "about": "Your pre-publish checklist. Each check says what to look for and where; `misses` records every time one slipped through. Edit freely or use `lookhere.py learn`. Set a check's weight to 0 to switch it off and keep its history.",
+  "checks": [
+    {
+      "id": "hook-early",
+      "name": "The opening doesn't earn the click",
+      "weight": 80,
+      "kinds": ["any"],
+      "keywords": ["intro", "hook", "opening", "cold open", "teaser"],
+      "look_for": "A new viewer knows almost at once what they'll get and why to stay. The strongest moment or claim comes before any channel branding, sponsor read or long setup, and it matches what the title promised.",
+      "where": "Watch the opening as a stranger would, once with sound off; set the title beside it.",
+      "how": "watch as a viewer",
+      "misses": []
+    },
+    {
+      "id": "audio-levels",
+      "name": "Audio too quiet, too loud or uneven",
+      "weight": 75,
+      "kinds": ["any"],
+      "keywords": ["audio", "mic", "music", "voice", "sound", "volume", "loudness"],
+      "look_for": "Speech is easy to follow on phone speakers; nothing crackles or distorts; volume doesn't swing between sections; background music never fights the voice.",
+      "where": "The loudest and the quietest passages, wherever music comes in, and segments recorded on a different day or mic.",
+      "how": "ear, or a loudness meter",
+      "misses": []
+    },
+    {
+      "id": "audio-sync",
+      "name": "Sound drifts out of sync with the picture",
+      "weight": 55,
+      "kinds": ["any"],
+      "keywords": ["sync", "separate audio", "external mic", "camera"],
+      "look_for": "Mouths and words line up, and still do late in the video (drift builds slowly).",
+      "where": "Early, midway and late in any long talking-head stretch.",
+      "how": "eye and ear",
+      "misses": []
+    },
+    {
+      "id": "caption-spelling",
+      "name": "A caption or on-screen word is spelled wrong",
+      "weight": 70,
+      "kinds": ["any"],
+      "keywords": ["caption", "captions", "subtitle", "subtitles", "lower third", "title card"],
+      "look_for": "Names, brands, product names, numbers and prices are spelled right, and auto-captions say what was actually said.",
+      "where": "Every title card, lower third and caption line, names and numbers first.",
+      "how": "read every line",
+      "misses": []
+    },
+    {
+      "id": "caption-safe-area",
+      "name": "Captions are hard to read or hidden by the app",
+      "weight": 55,
+      "kinds": ["any"],
+      "keywords": ["caption", "captions", "vertical", "short", "reel", "tiktok"],
+      "look_for": "Captions are big enough for a phone, have enough contrast (an outline or box helps), and stay inside the platform's safe area, clear of the like, comment and share buttons and the post's own caption.",
+      "where": "A preview in each app's upload screen, or the vertical export with a safe-area overlay.",
+      "how": "eye",
+      "misses": []
+    },
+    {
+      "id": "placeholder-text",
+      "name": "Placeholder or leftover text ships",
+      "weight": 70,
+      "kinds": ["any"],
+      "keywords": ["template", "graphic", "title card", "lower third", "draft", "placeholder"],
+      "look_for": "No 'TITLE HERE', lorem ipsum, TODO, template sample text, last week's date or the previous video's title anywhere on screen or in the post.",
+      "where": "Every graphic, title card, end card and the written description.",
+      "how": "read every graphic",
+      "misses": []
+    },
+    {
+      "id": "personal-info",
+      "name": "Personal or account details are visible",
+      "weight": 85,
+      "kinds": ["any"],
+      "keywords": ["screen", "screen recording", "browser", "desktop", "demo", "dashboard", "inbox", "tutorial"],
+      "look_for": "Pop-up notifications, saved logins, autofill suggestions, bookmarks bar, other tabs, account menus, home address or anyone else's details you didn't mean to show.",
+      "where": "Any part filmed on a computer or phone screen: scrub it and pause whenever a browser, inbox, chat or settings page is up.",
+      "how": "pause and read",
+      "misses": []
+    },
+    {
+      "id": "glitch-frames",
+      "name": "A glitch frame in the export",
+      "weight": 60,
+      "kinds": ["any"],
+      "keywords": ["edit", "transition", "jump cut", "export", "render"],
+      "look_for": "A blink of black, a stray frame from the wrong clip, a stutter or a freeze, often left by a tiny gap or overlap on the timeline.",
+      "where": "The exported file, not the editor: its very start and end, and every transition, played at full speed.",
+      "how": "watch the export",
+      "misses": []
+    },
+    {
+      "id": "vertical-reframe",
+      "name": "The vertical version crops out what matters",
+      "weight": 50,
+      "kinds": ["short", "vertical"],
+      "keywords": ["vertical", "crop", "reframe", "short", "reel", "tiktok", "9:16"],
+      "look_for": "When a wide video is reframed tall, the speaker, the product and any on-screen text are still inside the 9:16 frame.",
+      "where": "Every shot change in the vertical version, and any moment something on screen is pointed at.",
+      "how": "eye",
+      "misses": []
+    },
+    {
+      "id": "title-thumbnail-match",
+      "name": "Title and thumbnail don't work together",
+      "weight": 65,
+      "kinds": ["any"],
+      "keywords": ["title", "thumbnail", "cover"],
+      "look_for": "The thumbnail adds to the title instead of repeating it, uses only a few words, and its promise is one the video keeps.",
+      "where": "The title and thumbnail side by side in a preview of the platform's feed or search page.",
+      "how": "eye",
+      "misses": []
+    },
+    {
+      "id": "end-screen-cta",
+      "name": "The call to action or end screen is missing or wrong",
+      "weight": 55,
+      "kinds": ["any"],
+      "keywords": ["outro", "end screen", "call to action", "cta", "subscribe", "next video"],
+      "look_for": "One clear next step for the viewer; end screen elements point at the right video or playlist; the platform's end screen boxes don't cover faces or text the video shows underneath.",
+      "where": "The platform's end screen editor and its preview, after upload.",
+      "how": "preview after upload",
+      "misses": []
+    },
+    {
+      "id": "links-work",
+      "name": "A link in the description or post is broken or wrong",
+      "weight": 70,
+      "kinds": ["any"],
+      "keywords": ["link", "links", "description", "affiliate", "sponsor", "url", "pinned comment"],
+      "look_for": "Every link opens, lands on the right page, and carries the right tracking or affiliate tag; nothing points at a draft, a staging site or an expired offer.",
+      "where": "The description, pinned comment, end screen links and any link mentioned out loud.",
+      "how": "open each link",
+      "misses": []
+    },
+    {
+      "id": "chapters-match",
+      "name": "Chapters or timestamps don't match the video",
+      "weight": 45,
+      "kinds": ["long"],
+      "keywords": ["chapters", "timestamps", "description"],
+      "look_for": "The list starts at 0:00, each chapter lands where its topic starts, and none points at something that was cut.",
+      "where": "Each chapter time, clicked in the uploaded video.",
+      "how": "jump to each time",
+      "misses": []
+    },
+    {
+      "id": "rights-cleared",
+      "name": "Music or footage isn't cleared for this platform",
+      "weight": 50,
+      "kinds": ["any"],
+      "keywords": ["music", "song", "track", "stock", "footage", "b-roll"],
+      "look_for": "Every song, stock clip and borrowed image is licensed for this platform and this channel, and any required credit is in the description.",
+      "where": "Every music cue and every piece of footage you didn't shoot.",
+      "how": "check the license",
+      "misses": []
+    }
+  ]
+}
